@@ -21,13 +21,13 @@ jobs:
       - name: Download GitHub stats cards
         run: |
           BASE="https://github-readme-stats.vercel.app"
-          THEME="title_color=6C4DFF&icon_color=6C4DFF&text_color=2C3344&bg_color=E6EAF1&border_color=E6EAF1&border_radius=18"
+          THEME="title_color=C46B2C&icon_color=C46B2C&text_color=1C1917&bg_color=FFFFFF&border_color=E4D9CE&border_radius=14"
           curl -sL "${BASE}/api?username=junaid1233&show_icons=true&count_private=true&${THEME}" -o assets/stats.svg
           curl -sL "${BASE}/api/top-langs/?username=junaid1233&layout=compact&langs_count=6&hide=scss,shell,Procfile&${THEME}" -o assets/top-langs.svg
 
       - name: Download streak stats
         run: >
-          curl -sL "https://streak-stats.demolab.com/?user=junaid1233&background=E6EAF1&stroke=E6EAF1&ring=6C4DFF&fire=6C4DFF&currStreakLabel=6C4DFF&sideLabels=6D7688&currStreakNum=2C3344&sideNums=2C3344&dates=6D7688&border=E6EAF1&border_radius=18"
+          curl -sL "https://streak-stats.demolab.com/?user=junaid1233&background=FFFFFF&stroke=E4D9CE&ring=C46B2C&fire=C46B2C&currStreakLabel=C46B2C&sideLabels=6F675F&currStreakNum=1C1917&sideNums=1C1917&dates=6F675F&border=E4D9CE&border_radius=14"
           -o assets/streak.svg
 
       - name: Validate downloads
@@ -44,4 +44,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh profile assets [skip ci]"
-          file_pattern: "assets/stats.svg assets/top-langs.svg assets/streak.svg"
+          file_pattern: "assets/stats.svg assets/stats-dark.svg assets/top-langs.svg assets/top-langs-dark.svg assets/streak.svg assets/streak-dark.svg"

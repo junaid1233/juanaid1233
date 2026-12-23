@@ -1,87 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="324" viewBox="0 0 900 324" role="img" aria-label="Services">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" role="img" aria-label="Services">
   <title>Services</title>
   <defs>
     
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8B74FF"/>
-      <stop offset="1" stop-color="#5A38F0"/>
+      <stop offset="0" stop-color="#E0A36A"/>
+      <stop offset="1" stop-color="#8A4516"/>
     </linearGradient>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6C4DFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#6C4DFF" stop-opacity="1"/>
-      <stop offset="1" stop-color="#6C4DFF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#C46B2C" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C46B2C" stop-opacity="1"/>
+      <stop offset="1" stop-color="#C46B2C" stop-opacity="0"/>
     </linearGradient>
-    <filter id="raised" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
-      <feOffset in="blur" dx="7" dy="7" result="offDark"/>
-      <feFlood flood-color="#B7BFCE" flood-opacity="0.95" result="darkColor"/>
-      <feComposite in="darkColor" in2="offDark" operator="in" result="darkShadow"/>
-      <feOffset in="blur" dx="-7" dy="-7" result="offLight"/>
-      <feFlood flood-color="#FFFFFF" flood-opacity="0.95" result="lightColor"/>
-      <feComposite in="lightColor" in2="offLight" operator="in" result="lightShadow"/>
-      <feMerge>
-        <feMergeNode in="darkShadow"/>
-        <feMergeNode in="lightShadow"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
-      <feComponentTransfer in="SourceAlpha" result="inv">
-        <feFuncA type="table" tableValues="1 0"/>
-      </feComponentTransfer>
-      <feGaussianBlur in="inv" stdDeviation="3.5" result="blur"/>
-      <feOffset in="blur" dx="4" dy="4" result="offDark"/>
-      <feFlood flood-color="#B7BFCE" flood-opacity="0.9" result="darkColor"/>
-      <feComposite in="darkColor" in2="offDark" operator="in" result="darkRaw"/>
-      <feComposite in="darkRaw" in2="SourceAlpha" operator="in" result="darkInner"/>
-      <feOffset in="blur" dx="-4" dy="-4" result="offLight"/>
-      <feFlood flood-color="#FFFFFF" flood-opacity="0.9" result="lightColor"/>
-      <feComposite in="lightColor" in2="offLight" operator="in" result="lightRaw"/>
-      <feComposite in="lightRaw" in2="SourceAlpha" operator="in" result="lightInner"/>
-      <feMerge>
-        <feMergeNode in="SourceGraphic"/>
-        <feMergeNode in="darkInner"/>
-        <feMergeNode in="lightInner"/>
-      </feMerge>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.05" fill="#E4D3C4"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#C46B2C" stroke-opacity="0.18" stroke-width="1.2"/>
+    </pattern>
+    <filter id="soft" x="-8%" y="-14%" width="116%" height="136%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#1C1917" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1C1917" flood-opacity="0.07"/>
     </filter>
 
   </defs>
+  <rect x="0" y="0" width="900" height="336" fill="url(#dots)" opacity="0.55"/>
+  <rect x="40" y="30" width="18" height="18" rx="4" fill="#F8EDE3" stroke="#C46B2C" stroke-width="1"/>
+  <rect x="45" y="35" width="8" height="8" rx="1.5" fill="#C46B2C"/>
+  <text x="68" y="44" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">SERVICES</text>
+  <text x="40" y="82" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="28" font-weight="700">What I can build for teams</text>
+  <line x1="40" y1="98" x2="700" y2="98" stroke="#E4D9CE" stroke-width="1"/>
+  <line x1="712" y1="98" x2="860" y2="98" stroke="#C46B2C" stroke-width="1.6"/>
+  <circle cx="706" cy="98" r="3.2" fill="#C46B2C"/>
+
   
-  <rect width="900" height="324" rx="28" fill="#E6EAF1"/>
-  <rect x="16" y="16" width="868" height="292" rx="24" fill="#E6EAF1" filter="url(#raised)"/>
+  <rect x="40" y="122" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="276" y="132" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="40" y="136" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="58" cy="138" r="2.2" fill="#C46B2C"/>
 
-  <text x="40" y="52" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">SERVICES</text>
-  <text x="40" y="88" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">What I can build for teams</text>
+  <text x="58" y="158" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">01</text>
+  <text x="86" y="158" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AI Development</text>
+  <text x="58" y="184" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Custom products around real workflows</text>
+
   
-  <rect x="40" y="112" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="58" y="144" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">01</text>
-  <text x="86" y="144" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AI Development</text>
-  <text x="58" y="170" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Custom products around real workflows</text>
+  <rect x="320" y="122" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="556" y="132" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="320" y="136" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="338" cy="138" r="2.2" fill="#C46B2C"/>
 
-  <rect x="320" y="112" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="338" y="144" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">02</text>
-  <text x="366" y="144" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AI Agents</text>
-  <text x="338" y="170" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Decision flows that keep moving</text>
+  <text x="338" y="158" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">02</text>
+  <text x="366" y="158" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AI Agents</text>
+  <text x="338" y="184" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Decision flows that keep moving</text>
 
-  <rect x="600" y="112" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="618" y="144" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">03</text>
-  <text x="646" y="144" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Computer Vision</text>
-  <text x="618" y="170" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Detection, monitoring, analysis</text>
+  
+  <rect x="600" y="122" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="836" y="132" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="600" y="136" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="618" cy="138" r="2.2" fill="#C46B2C"/>
 
-  <rect x="40" y="208" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="58" y="240" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">04</text>
-  <text x="86" y="240" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Generative AI</text>
-  <text x="58" y="266" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Assistants grounded in your data</text>
+  <text x="618" y="158" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">03</text>
+  <text x="646" y="158" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Computer Vision</text>
+  <text x="618" y="184" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Detection, monitoring, analysis</text>
 
-  <rect x="320" y="208" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="338" y="240" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">05</text>
-  <text x="366" y="240" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Automation</text>
-  <text x="338" y="266" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Support, ops, and reporting loops</text>
+  
+  <rect x="40" y="222" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="276" y="232" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="40" y="236" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="58" cy="238" r="2.2" fill="#C46B2C"/>
 
-  <rect x="600" y="208" width="264" height="82" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
-  <text x="618" y="240" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">06</text>
-  <text x="646" y="240" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Machine Learning</text>
-  <text x="618" y="266" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Forecasting scoped for operations</text>
+  <text x="58" y="258" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">04</text>
+  <text x="86" y="258" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Generative AI</text>
+  <text x="58" y="284" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Assistants grounded in your data</text>
 
+  
+  <rect x="320" y="222" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="556" y="232" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="320" y="236" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="338" cy="238" r="2.2" fill="#C46B2C"/>
+
+  <text x="338" y="258" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">05</text>
+  <text x="366" y="258" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Automation</text>
+  <text x="338" y="284" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Support, ops, and reporting loops</text>
+
+  
+  <rect x="600" y="222" width="264" height="86" rx="16" fill="#FFFFFF" stroke="#E4D9CE" stroke-width="1" filter="url(#soft)"/>
+  <rect x="836" y="232" width="16" height="66" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="600" y="236" width="4" height="58" rx="2" fill="#C46B2C"/>
+  <circle cx="618" cy="238" r="2.2" fill="#C46B2C"/>
+
+  <text x="618" y="258" fill="#C46B2C" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700">06</text>
+  <text x="646" y="258" fill="#1C1917" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Machine Learning</text>
+  <text x="618" y="284" fill="#6F675F" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Forecasting scoped for operations</text>
 
 </svg>

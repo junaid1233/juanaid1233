@@ -6,14 +6,22 @@
   <title>Muhammad Junaid — GitHub Profile Preview</title>
   <style>
     :root {
-      --bg: #e6eaf1;
-      --panel: #e6eaf1;
-      --text: #2c3344;
-      --muted: #6d7688;
-      --line: #d5dbe6;
-      --accent: #6c4dff;
-      --neu-dark: #c3cad8;
-      --neu-light: #ffffff;
+      --bg: #ffffff;
+      --panel: #ffffff;
+      --text: #1c1917;
+      --muted: #6f675f;
+      --line: #e4d9ce;
+      --accent: #c46b2c;
+      --shadow: 0 1px 2px rgba(28, 25, 23, 0.07), 0 10px 24px rgba(28, 25, 23, 0.07);
+    }
+    body[data-theme="dark"] {
+      --bg: #0d1117;
+      --panel: #161b22;
+      --text: #f3eee8;
+      --muted: #b0a79e;
+      --line: #3a332e;
+      --accent: #e0a36a;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.38), 0 10px 24px rgba(0, 0, 0, 0.30);
     }
     * { box-sizing: border-box; }
     body {
@@ -23,28 +31,43 @@
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
     }
     .page { max-width: 980px; margin: 0 auto; padding: 32px 16px 80px; }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
     .profile {
       display: flex;
       gap: 16px;
       align-items: center;
-      margin-bottom: 24px;
     }
     .avatar {
       width: 72px;
       height: 72px;
-      border-radius: 22px;
-      border: 0;
+      border-radius: 18px;
+      border: 1px solid var(--line);
       background: var(--panel);
-      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
+      box-shadow: var(--shadow);
     }
     h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.03em; }
     .handle { color: var(--muted); margin-top: 4px; }
-    .readme {
+    .mode {
+      border: 1px solid var(--line);
       background: var(--panel);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+    .readme {
+      background: transparent;
       border: 0;
-      border-radius: 32px;
-      padding: 22px 18px 30px;
-      box-shadow: 14px 14px 28px var(--neu-dark), -14px -14px 28px var(--neu-light);
+      padding: 4px 0 12px;
     }
     .readme h2 {
       margin: 0 0 16px;
@@ -57,7 +80,6 @@
       width: 100%;
       height: auto;
       margin: 12px 0;
-      border-radius: 20px;
     }
     .center { text-align: center; margin: 14px 0; }
     .row { display: flex; gap: 12px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
@@ -65,10 +87,7 @@
       height: 195px;
       width: auto;
       max-width: 100%;
-      border-radius: 18px;
-      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
     }
-    .badge { height: 28px; margin: 3px; }
     .chips {
       display: flex;
       justify-content: center;
@@ -78,7 +97,7 @@
       margin: 10px 0 6px;
     }
     .chips a, .chips span { display: inline-flex; line-height: 0; }
-    .chips img { height: 44px; width: auto; border-radius: 14px; }
+    .chips img { height: 44px; width: auto; }
     .links {
       display: flex;
       justify-content: center;
@@ -92,13 +111,10 @@
     .links img {
       width: 100%;
       height: auto;
-      border-radius: 16px;
     }
     details { color: var(--text); margin-top: 12px; }
     summary { cursor: pointer; }
-    details.fold {
-      margin: 10px 0;
-    }
+    details.fold { margin: 10px 0; }
     details.fold > summary {
       list-style: none;
       display: flex;
@@ -106,11 +122,12 @@
       justify-content: space-between;
       gap: 12px;
       padding: 14px 18px;
-      border-radius: 18px;
+      border-radius: 14px;
       background: var(--panel);
       color: var(--text);
       font-weight: 700;
-      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
     }
     details.fold > summary::-webkit-details-marker { display: none; }
     details.fold > summary::after {
@@ -122,84 +139,106 @@
       transform: rotate(45deg);
       transition: transform 0.15s ease;
     }
-    details.fold[open] > summary {
-      box-shadow: inset 7px 7px 14px var(--neu-dark), inset -7px -7px 14px var(--neu-light);
-    }
     details.fold[open] > summary::after { transform: rotate(225deg); }
-    details.fold .fold-body { padding: 4px 2px 2px; }
     .snake-wrap {
-      background: var(--panel);
-      border: 0;
-      border-radius: 22px;
-      padding: 16px 12px 10px;
-      box-shadow: inset 7px 7px 14px var(--neu-dark), inset -7px -7px 14px var(--neu-light);
+      background: transparent;
+      padding: 4px 0 0;
     }
     .snake-wrap img { display: block; width: 100%; height: auto; }
     @media (max-width: 640px) {
+      .top { align-items: flex-start; }
       .links { flex-wrap: wrap; width: min(100%, 340px); }
       .links a { flex: 1 1 calc(50% - 8px); max-width: 164px; }
     }
   </style>
 </head>
-<body>
+<body data-theme="light">
   <div class="page">
-    <div class="profile">
-      <img class="avatar" src="https://avatars.githubusercontent.com/u/126646846?v=4" alt="Muhammad Junaid" />
-      <div>
-        <h1>Muhammad Junaid</h1>
-        <div class="handle">junaid1233 · AI Engineer · Karachi</div>
+    <div class="top">
+      <div class="profile">
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/126646846?v=4" alt="Muhammad Junaid" />
+        <div>
+          <h1>Muhammad Junaid</h1>
+          <div class="handle">junaid1233 · AI Engineer · Karachi</div>
+        </div>
       </div>
+      <button class="mode" id="mode" type="button">Dark mode</button>
     </div>
     <div class="readme">
       <h2>README.md</h2>
-      <img class="panel" src="assets/header.svg?v=header11" alt="header" />
+      <img class="panel" data-asset="assets/header.svg" alt="header" />
       <div class="chips">
-        <span><img src="assets/chip-visitors.svg?v=chips1" alt="visitors 36" /></span>
-        <span><img src="assets/chip-followers.svg?v=chips1" alt="followers 4" /></span>
-        <span><img src="assets/chip-open.svg?v=chips1" alt="open to AI roles" /></span>
-        <span><img src="assets/chip-study.svg?v=chips1" alt="MS AI, NED University" /></span>
+        <span><img data-asset="assets/chip-visitors.svg" alt="visitors 36" /></span>
+        <span><img data-asset="assets/chip-followers.svg" alt="followers 4" /></span>
+        <span><img data-asset="assets/chip-open.svg" alt="open to AI roles" /></span>
+        <span><img data-asset="assets/chip-study.svg" alt="MS AI, NED University" /></span>
       </div>
-      <img class="panel" src="assets/panel-about.svg" alt="about" />
-      <img class="panel" src="assets/panel-now.svg" alt="now" />
-      <img class="panel" src="assets/panel-expertise.svg" alt="expertise" />
-      <img class="panel" src="assets/divider.svg" alt="divider" />
-      <img class="panel" src="assets/panel-work.svg?v=projects1" alt="projects" />
+      <img class="panel" data-asset="assets/panel-about.svg" alt="about" />
+      <img class="panel" data-asset="assets/panel-now.svg" alt="now" />
+      <img class="panel" data-asset="assets/panel-expertise.svg" alt="expertise" />
+      <img class="panel" data-asset="assets/divider.svg" alt="divider" />
+      <img class="panel" data-asset="assets/panel-work.svg" alt="projects" />
       <div class="chips">
-        <a href="https://github.com/junaid1233/GestureCam-AI"><img src="assets/tag-gesturecam.svg?v=projects1" alt="GestureCam AI" /></a>
-        <a href="https://github.com/junaid1233/voice-assistant-desktop-automation"><img src="assets/tag-bluepilot.svg?v=projects1" alt="BluePilot" /></a>
-        <a href="https://github.com/junaid1233/ai-doctor-project"><img src="assets/tag-bluesight.svg?v=projects1" alt="BlueSight" /></a>
-        <a href="https://github.com/junaid1233/spotter-fuel-route-api"><img src="assets/tag-fuel.svg?v=projects1" alt="Fuel Route API" /></a>
-        <a href="https://github.com/junaid1233/collab-docs-editor"><img src="assets/tag-raxha.svg?v=projects1" alt="Raxha Docs" /></a>
-        <a href="https://github.com/junaid1233/AI_Note_Summarizer"><img src="assets/tag-notes.svg?v=projects1" alt="Note Summarizer" /></a>
+        <a href="https://github.com/junaid1233/GestureCam-AI"><img data-asset="assets/tag-gesturecam.svg" alt="GestureCam AI" /></a>
+        <a href="https://github.com/junaid1233/voice-assistant-desktop-automation"><img data-asset="assets/tag-bluepilot.svg" alt="BluePilot" /></a>
+        <a href="https://github.com/junaid1233/ai-doctor-project"><img data-asset="assets/tag-bluesight.svg" alt="BlueSight" /></a>
+        <a href="https://github.com/junaid1233/spotter-fuel-route-api"><img data-asset="assets/tag-fuel.svg" alt="Fuel Route API" /></a>
+        <a href="https://github.com/junaid1233/collab-docs-editor"><img data-asset="assets/tag-raxha.svg" alt="Raxha Docs" /></a>
+        <a href="https://github.com/junaid1233/AI_Note_Summarizer"><img data-asset="assets/tag-notes.svg" alt="Note Summarizer" /></a>
       </div>
-      <img class="panel" src="assets/panel-journey.svg" alt="journey" />
-      <img class="panel" src="assets/panel-services.svg" alt="services" />
-      <img class="panel" src="assets/divider.svg" alt="divider" />
-      <img class="panel" src="assets/panel-activity.svg" alt="activity" />
+      <img class="panel" data-asset="assets/panel-journey.svg" alt="journey" />
+      <img class="panel" data-asset="assets/panel-services.svg" alt="services" />
+      <img class="panel" data-asset="assets/divider.svg" alt="divider" />
+      <img class="panel" data-asset="assets/panel-activity.svg" alt="activity" />
       <div class="row">
-        <img src="assets/stats.svg" alt="stats" />
-        <img src="assets/top-langs.svg" alt="langs" />
+        <img data-asset="assets/stats.svg" alt="stats" />
+        <img data-asset="assets/top-langs.svg" alt="langs" />
       </div>
-      <div class="center"><img src="assets/streak.svg" alt="streak" style="border-radius:18px; box-shadow: 8px 8px 16px #c3cad8, -8px -8px 16px #ffffff;" /></div>
+      <div class="center"><img data-asset="assets/streak.svg" alt="streak" /></div>
       <details class="fold">
         <summary>Extended metrics</summary>
-        <img class="panel" src="github-metrics.svg?v=ready1" alt="Extended GitHub metrics" />
+        <img class="panel" data-asset="github-metrics.svg" alt="Extended GitHub metrics" />
       </details>
-      <img class="panel" src="assets/divider.svg" alt="divider" />
-      <img class="panel" src="assets/panel-connect.svg" alt="connect" />
+      <img class="panel" data-asset="assets/divider.svg" alt="divider" />
+      <img class="panel" data-asset="assets/panel-connect.svg" alt="connect" />
       <div class="links">
-        <a href="https://github.com/junaid1233"><img src="assets/link-github.svg?v=links2" alt="GitHub" /></a>
-        <a href="https://www.linkedin.com/in/muhammad-junaid-56b051282/"><img src="assets/link-linkedin.svg?v=links2" alt="LinkedIn" /></a>
-        <a href="https://orcid.org/0009-0005-5645-6562"><img src="assets/link-orcid.svg?v=links2" alt="ORCID" /></a>
-        <a href="mailto:muhamadjunaid27@gmail.com"><img src="assets/link-email.svg?v=links2" alt="Email" /></a>
+        <a href="https://github.com/junaid1233"><img data-asset="assets/link-github.svg" alt="GitHub" /></a>
+        <a href="https://www.linkedin.com/in/muhammad-junaid-56b051282/"><img data-asset="assets/link-linkedin.svg" alt="LinkedIn" /></a>
+        <a href="https://orcid.org/0009-0005-5645-6562"><img data-asset="assets/link-orcid.svg" alt="ORCID" /></a>
+        <a href="mailto:muhamadjunaid27@gmail.com"><img data-asset="assets/link-email.svg" alt="Email" /></a>
       </div>
-      <img class="panel" src="assets/footer.svg" alt="footer" />
-      <img class="panel" src="assets/divider.svg" alt="divider" />
-      <img class="panel" src="assets/panel-snake.svg" alt="snake heading" />
+      <img class="panel" data-asset="assets/footer.svg" alt="footer" />
+      <img class="panel" data-asset="assets/divider.svg" alt="divider" />
+      <img class="panel" data-asset="assets/panel-snake.svg" alt="snake heading" />
       <div class="snake-wrap">
-        <img src="assets/snake.svg" alt="Contribution snake" />
+        <img data-asset="assets/snake.svg" alt="Contribution snake" />
       </div>
     </div>
   </div>
+  <script>
+    const button = document.getElementById("mode");
+    const version = "rich1";
+
+    function assetPath(path, dark) {
+      if (!dark) return path + "?v=" + version;
+      if (path === "assets/snake.svg") return "assets/snake-dark.svg?v=" + version;
+      return path.replace(/\.svg$/, "-dark.svg") + "?v=" + version;
+    }
+
+    function applyTheme(theme) {
+      const dark = theme === "dark";
+      document.body.dataset.theme = theme;
+      button.textContent = dark ? "Light mode" : "Dark mode";
+      document.querySelectorAll("[data-asset]").forEach((img) => {
+        img.src = assetPath(img.dataset.asset, dark);
+      });
+    }
+
+    const initial = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    applyTheme(initial);
+    button.addEventListener("click", () => {
+      applyTheme(document.body.dataset.theme === "dark" ? "light" : "dark");
+    });
+  </script>
 </body>
 </html>
