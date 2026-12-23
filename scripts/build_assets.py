@@ -6,6 +6,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 ASSETS.mkdir(exist_ok=True)
+ASSET_VERSION = "copper2"
 
 FONT = "Segoe UI, Arial, Helvetica, sans-serif"
 
@@ -699,6 +700,26 @@ def main() -> None:
         recolor_snake(dark_src, dark_src, dark=True)
         print("wrote snake-dark.svg")
     restyle_cards()
+    publish_versioned_assets()
+
+
+def versioned_path(path: Path) -> Path:
+    return path.with_name(f"{path.stem}-{ASSET_VERSION}{path.suffix}")
+
+
+def publish_versioned_assets() -> None:
+    sources = [
+        path
+        for path in ASSETS.glob("*.svg")
+        if f"-{ASSET_VERSION}" not in path.stem and path.name not in {"tag-dino.svg", "github-metrics-live.svg"}
+    ]
+    sources.extend([ROOT / "github-metrics.svg", ROOT / "github-metrics-dark.svg"])
+    for src in sources:
+        if not src.exists():
+            continue
+        dest = versioned_path(src)
+        dest.write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+        print("versioned", dest.name)
 
 
 if __name__ == "__main__":

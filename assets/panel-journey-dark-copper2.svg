@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="472" viewBox="0 0 900 472" role="img" aria-label="Journey">
+  <title>Journey</title>
+  <defs>
+    
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0A36A"/>
+      <stop offset="1" stop-color="#8A4516"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0A36A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E0A36A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#E0A36A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.05" fill="#3A332E"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E0A36A" stroke-opacity="0.18" stroke-width="1.2"/>
+    </pattern>
+    <filter id="soft" x="-8%" y="-14%" width="116%" height="136%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#000000" flood-opacity="0.38"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.30"/>
+    </filter>
+
+  </defs>
+  <rect x="0" y="0" width="900" height="472" fill="url(#dots)" opacity="0.55"/>
+  <rect x="40" y="30" width="18" height="18" rx="4" fill="#2A211C" stroke="#E0A36A" stroke-width="1"/>
+  <rect x="45" y="35" width="8" height="8" rx="1.5" fill="#E0A36A"/>
+  <text x="68" y="44" fill="#E0A36A" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">JOURNEY</text>
+  <text x="40" y="82" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Experience, study, and credentials</text>
+  <line x1="40" y1="98" x2="700" y2="98" stroke="#3A332E" stroke-width="1"/>
+  <line x1="712" y1="98" x2="860" y2="98" stroke="#E0A36A" stroke-width="1.6"/>
+  <circle cx="706" cy="98" r="3.2" fill="#E0A36A"/>
+
+  <line x1="58" y1="124" x2="58" y2="320" stroke="#3A332E" stroke-width="2"/>
+  
+  <circle cx="58" cy="132" r="7" fill="#E0A36A" stroke="#E0A36A" stroke-width="1.5"/>
+  <circle cx="58" cy="132" r="2.4" fill="#161B22"/>
+  <text x="78" y="136" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="136" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">AI Engineer</text>
+  <text x="500" y="136" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Encore Pay  ·  Dubai, remote</text>
+
+  <circle cx="58" cy="168" r="7" fill="#E0A36A" stroke="#E0A36A" stroke-width="1.5"/>
+  <circle cx="58" cy="168" r="2.4" fill="#161B22"/>
+  <text x="78" y="172" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="172" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Associate AI Developer</text>
+  <text x="500" y="172" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Bizaffix  ·  Austin, remote</text>
+
+  <circle cx="58" cy="204" r="7" fill="#E0A36A" stroke="#E0A36A" stroke-width="1.5"/>
+  <circle cx="58" cy="204" r="2.4" fill="#161B22"/>
+  <text x="78" y="208" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="208" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Team Lead</text>
+  <text x="500" y="208" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Bluexech AI  ·  Client delivery</text>
+
+  <circle cx="58" cy="240" r="7" fill="#161B22" stroke="#3A332E" stroke-width="1.5"/>
+  <circle cx="58" cy="240" r="2.4" fill="#E0A36A"/>
+  <text x="78" y="244" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2025 — 2026</text>
+  <text x="210" y="244" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Associate Python Developer</text>
+  <text x="500" y="244" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Aerial Teknology  ·  Odoo / APIs</text>
+
+  <circle cx="58" cy="276" r="7" fill="#161B22" stroke="#3A332E" stroke-width="1.5"/>
+  <circle cx="58" cy="276" r="2.4" fill="#E0A36A"/>
+  <text x="78" y="280" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2024 — 2025</text>
+  <text x="210" y="280" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Jr. Full Stack Developer</text>
+  <text x="500" y="280" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">iTANZ  ·  Django, Flask, React</text>
+
+  <circle cx="58" cy="312" r="7" fill="#161B22" stroke="#3A332E" stroke-width="1.5"/>
+  <circle cx="58" cy="312" r="2.4" fill="#E0A36A"/>
+  <text x="78" y="316" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2023 — 2024</text>
+  <text x="210" y="316" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Frontend Web Developer</text>
+  <text x="500" y="316" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Logic Saint  ·  React, Next.js</text>
+
+  
+  <rect x="40" y="348" width="820" height="96" rx="16" fill="#161B22" stroke="#3A332E" stroke-width="1" filter="url(#soft)"/>
+  <rect x="832" y="358" width="16" height="76" fill="url(#hatch)" opacity="0.9"/>
+  <rect x="40" y="362" width="4" height="68" rx="2" fill="#7EBEB8"/>
+  <circle cx="58" cy="364" r="2.2" fill="#7EBEB8"/>
+
+  
+  <circle cx="67" cy="373" r="13" fill="#2A211C"/>
+  <g transform="translate(56 362)"><path d="M4.8 9.2 L11 6.2 L17.2 9.2 L11 12.2 Z" fill="none" stroke="#E0A36A" stroke-width="1.3"/><path d="M7.2 10.6 V14.2 C8.4 15.2 13.6 15.2 14.8 14.2 V10.6" fill="none" stroke="#E0A36A" stroke-width="1.3"/></g>
+
+  <text x="92" y="378" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">MS Artificial Intelligence   ·   NED University   ·   2025–2027</text>
+  <text x="92" y="402" fill="#F3EEE8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400">BS Computer Science   ·   SMIU   ·   2020–2024</text>
+  <text x="60" y="428" fill="#B0A79E" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Azure AI Fundamentals   ·   Google Cloud AI   ·   ORCID 0009-0005-5645-6562</text>
+
+</svg>
