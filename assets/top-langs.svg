@@ -23,7 +23,7 @@
       <feFlood flood-color="#B7BFCE" flood-opacity="0.95" result="darkColor"/>
       <feComposite in="darkColor" in2="offDark" operator="in" result="darkShadow"/>
       <feOffset in="blur" dx="-7" dy="-7" result="offLight"/>
-      <feFlood flood-color="#E6EAF1" flood-opacity="0.95" result="lightColor"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.95" result="lightColor"/>
       <feComposite in="lightColor" in2="offLight" operator="in" result="lightShadow"/>
       <feMerge>
         <feMergeNode in="darkShadow"/>
@@ -41,7 +41,7 @@
       <feComposite in="darkColor" in2="offDark" operator="in" result="darkRaw"/>
       <feComposite in="darkRaw" in2="SourceAlpha" operator="in" result="darkInner"/>
       <feOffset in="blur" dx="-4" dy="-4" result="offLight"/>
-      <feFlood flood-color="#E6EAF1" flood-opacity="0.9" result="lightColor"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.9" result="lightColor"/>
       <feComposite in="lightColor" in2="offLight" operator="in" result="lightRaw"/>
       <feComposite in="lightRaw" in2="SourceAlpha" operator="in" result="lightInner"/>
       <feMerge>
@@ -134,7 +134,7 @@
           y="0.5"
           rx="18"
           height="99%"
-          stroke="none"
+          stroke="#E6EAF1"
           width="299"
           fill="#E6EAF1"
           stroke-opacity="1"
@@ -173,7 +173,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="83.01"
+          width="81.3"
           height="8"
           fill="#f1e05a"
         />
@@ -181,9 +181,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="83.01"
+          x="81.3"
           y="0"
-          width="67.61"
+          width="70.08"
           height="8"
           fill="#3572A5"
         />
@@ -191,9 +191,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="150.62"
+          x="151.38"
           y="0"
-          width="42.22"
+          width="42.65"
           height="8"
           fill="#e34c26"
         />
@@ -201,9 +201,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="192.84"
+          x="194.03"
           y="0"
-          width="35.68"
+          width="34.95"
           height="8"
           fill="#663399"
         />
@@ -211,9 +211,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="228.52"
+          x="228.98000000000002"
           y="0"
-          width="21.48"
+          width="21.03"
           height="8"
           fill="#3178c6"
         />
@@ -224,35 +224,35 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 33.20%
+        JavaScript 32.52%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 27.04%
+        Python 28.03%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 16.89%
+        HTML 17.06%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 14.27%
+        CSS 13.98%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 8.59%
+        TypeScript 8.41%
       </text>
     </g>
   </g></g>

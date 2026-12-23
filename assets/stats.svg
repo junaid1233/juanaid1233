@@ -23,7 +23,7 @@
       <feFlood flood-color="#B7BFCE" flood-opacity="0.95" result="darkColor"/>
       <feComposite in="darkColor" in2="offDark" operator="in" result="darkShadow"/>
       <feOffset in="blur" dx="-7" dy="-7" result="offLight"/>
-      <feFlood flood-color="#E6EAF1" flood-opacity="0.95" result="lightColor"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.95" result="lightColor"/>
       <feComposite in="lightColor" in2="offLight" operator="in" result="lightShadow"/>
       <feMerge>
         <feMergeNode in="darkShadow"/>
@@ -41,7 +41,7 @@
       <feComposite in="darkColor" in2="offDark" operator="in" result="darkRaw"/>
       <feComposite in="darkRaw" in2="SourceAlpha" operator="in" result="darkInner"/>
       <feOffset in="blur" dx="-4" dy="-4" result="offLight"/>
-      <feFlood flood-color="#E6EAF1" flood-opacity="0.9" result="lightColor"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.9" result="lightColor"/>
       <feComposite in="lightColor" in2="offLight" operator="in" result="lightRaw"/>
       <feComposite in="lightRaw" in2="SourceAlpha" operator="in" result="lightInner"/>
       <feMerge>
@@ -52,7 +52,7 @@
     </filter>
 </defs>
         <title id="titleId">Muhammad Junaid's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 86, Total Commits  (last year) : 54, Total PRs: 6, Total Issues: 1, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 86, Total Commits  (last year) : 55, Total PRs: 6, Total Issues: 1, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -116,7 +116,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 180.95553213105583;
+        stroke-dashoffset: 180.8556817649141;
       }
     }
   
@@ -152,7 +152,7 @@
           y="0.5"
           rx="18"
           height="99%"
-          stroke="none"
+          stroke="#E6EAF1"
           width="466"
           fill="#E6EAF1"
           stroke-opacity="1"
@@ -220,7 +220,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >54</text>
+      >55</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
