@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456" role="img" aria-label="Journey">
+  <title>Journey</title>
+  <defs>
+    
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B74FF"/>
+      <stop offset="1" stop-color="#5A38F0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6C4DFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6C4DFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#6C4DFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="raised" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset in="blur" dx="7" dy="7" result="offDark"/>
+      <feFlood flood-color="#B7BFCE" flood-opacity="0.95" result="darkColor"/>
+      <feComposite in="darkColor" in2="offDark" operator="in" result="darkShadow"/>
+      <feOffset in="blur" dx="-7" dy="-7" result="offLight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.95" result="lightColor"/>
+      <feComposite in="lightColor" in2="offLight" operator="in" result="lightShadow"/>
+      <feMerge>
+        <feMergeNode in="darkShadow"/>
+        <feMergeNode in="lightShadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceAlpha" result="inv">
+        <feFuncA type="table" tableValues="1 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="inv" stdDeviation="3.5" result="blur"/>
+      <feOffset in="blur" dx="4" dy="4" result="offDark"/>
+      <feFlood flood-color="#B7BFCE" flood-opacity="0.9" result="darkColor"/>
+      <feComposite in="darkColor" in2="offDark" operator="in" result="darkRaw"/>
+      <feComposite in="darkRaw" in2="SourceAlpha" operator="in" result="darkInner"/>
+      <feOffset in="blur" dx="-4" dy="-4" result="offLight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.9" result="lightColor"/>
+      <feComposite in="lightColor" in2="offLight" operator="in" result="lightRaw"/>
+      <feComposite in="lightRaw" in2="SourceAlpha" operator="in" result="lightInner"/>
+      <feMerge>
+        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="darkInner"/>
+        <feMergeNode in="lightInner"/>
+      </feMerge>
+    </filter>
+
+  </defs>
+  
+  <rect width="900" height="456" rx="28" fill="#E6EAF1"/>
+  <rect x="16" y="16" width="868" height="424" rx="24" fill="#E6EAF1" filter="url(#raised)"/>
+
+  <text x="40" y="52" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">JOURNEY</text>
+  <text x="40" y="88" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Experience, study, and credentials</text>
+  <line x1="58" y1="118" x2="58" y2="312" stroke="#D5DBE6" stroke-width="2"/>
+  
+  <circle cx="58" cy="124" r="7" fill="#6C4DFF" filter="url(#raised)"/>
+  <text x="78" y="128" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="128" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">AI Engineer</text>
+  <text x="500" y="128" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Encore Pay  ·  Dubai, remote</text>
+
+  <circle cx="58" cy="160" r="7" fill="#6C4DFF" filter="url(#raised)"/>
+  <text x="78" y="164" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="164" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Associate AI Developer</text>
+  <text x="500" y="164" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Bizaffix  ·  Austin, remote</text>
+
+  <circle cx="58" cy="196" r="7" fill="#6C4DFF" filter="url(#raised)"/>
+  <text x="78" y="200" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2026 — Now</text>
+  <text x="210" y="200" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Team Lead</text>
+  <text x="500" y="200" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Bluexech AI  ·  Client delivery</text>
+
+  <circle cx="58" cy="232" r="7" fill="#E6EAF1" filter="url(#raised)"/>
+  <text x="78" y="236" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2025 — 2026</text>
+  <text x="210" y="236" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Associate Python Developer</text>
+  <text x="500" y="236" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Aerial Teknology  ·  Odoo / APIs</text>
+
+  <circle cx="58" cy="268" r="7" fill="#E6EAF1" filter="url(#raised)"/>
+  <text x="78" y="272" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2024 — 2025</text>
+  <text x="210" y="272" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Jr. Full Stack Developer</text>
+  <text x="500" y="272" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">iTANZ  ·  Django, Flask, React</text>
+
+  <circle cx="58" cy="304" r="7" fill="#E6EAF1" filter="url(#raised)"/>
+  <text x="78" y="308" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">2023 — 2024</text>
+  <text x="210" y="308" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Frontend Web Developer</text>
+  <text x="500" y="308" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Logic Saint  ·  React, Next.js</text>
+
+  <rect x="40" y="340" width="820" height="88" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="60" y="372" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">MS Artificial Intelligence   ·   NED University   ·   2025–2027</text>
+  <text x="60" y="396" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">BS Computer Science   ·   SMIU   ·   2020–2024</text>
+  <text x="60" y="418" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Azure AI Fundamentals   ·   Google Cloud AI   ·   ORCID 0009-0005-5645-6562</text>
+
+</svg>

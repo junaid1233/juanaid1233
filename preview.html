@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Junaid — GitHub Profile Preview</title>
+  <style>
+    :root {
+      --bg: #e6eaf1;
+      --panel: #e6eaf1;
+      --text: #2c3344;
+      --muted: #6d7688;
+      --line: #d5dbe6;
+      --accent: #6c4dff;
+      --neu-dark: #c3cad8;
+      --neu-light: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    .page { max-width: 980px; margin: 0 auto; padding: 32px 16px 80px; }
+    .profile {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 22px;
+      border: 0;
+      background: var(--panel);
+      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
+    }
+    h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.03em; }
+    .handle { color: var(--muted); margin-top: 4px; }
+    .readme {
+      background: var(--panel);
+      border: 0;
+      border-radius: 32px;
+      padding: 22px 18px 30px;
+      box-shadow: 14px 14px 28px var(--neu-dark), -14px -14px 28px var(--neu-light);
+    }
+    .readme h2 {
+      margin: 0 0 16px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    img.panel {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 12px 0;
+      border-radius: 20px;
+    }
+    .center { text-align: center; margin: 14px 0; }
+    .row { display: flex; gap: 12px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
+    .row img {
+      height: 195px;
+      width: auto;
+      max-width: 100%;
+      border-radius: 18px;
+      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
+    }
+    .badge { height: 28px; margin: 3px; }
+    .chips {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 6px;
+    }
+    .chips a, .chips span { display: inline-flex; line-height: 0; }
+    .chips img { height: 44px; width: auto; border-radius: 14px; }
+    .links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 8px;
+      width: min(100%, 680px);
+      margin: 10px auto 6px;
+    }
+    .links a { display: inline-flex; line-height: 0; flex: 1 1 0; max-width: 164px; }
+    .links img {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+    }
+    details { color: var(--text); margin-top: 12px; }
+    summary { cursor: pointer; }
+    details.fold {
+      margin: 10px 0;
+    }
+    details.fold > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-radius: 18px;
+      background: var(--panel);
+      color: var(--text);
+      font-weight: 700;
+      box-shadow: 8px 8px 16px var(--neu-dark), -8px -8px 16px var(--neu-light);
+    }
+    details.fold > summary::-webkit-details-marker { display: none; }
+    details.fold > summary::after {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-right: 2px solid var(--accent);
+      border-bottom: 2px solid var(--accent);
+      transform: rotate(45deg);
+      transition: transform 0.15s ease;
+    }
+    details.fold[open] > summary {
+      box-shadow: inset 7px 7px 14px var(--neu-dark), inset -7px -7px 14px var(--neu-light);
+    }
+    details.fold[open] > summary::after { transform: rotate(225deg); }
+    details.fold .fold-body { padding: 4px 2px 2px; }
+    .snake-wrap {
+      background: var(--panel);
+      border: 0;
+      border-radius: 22px;
+      padding: 16px 12px 10px;
+      box-shadow: inset 7px 7px 14px var(--neu-dark), inset -7px -7px 14px var(--neu-light);
+    }
+    .snake-wrap img { display: block; width: 100%; height: auto; }
+    @media (max-width: 640px) {
+      .links { flex-wrap: wrap; width: min(100%, 340px); }
+      .links a { flex: 1 1 calc(50% - 8px); max-width: 164px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="profile">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/126646846?v=4" alt="Muhammad Junaid" />
+      <div>
+        <h1>Muhammad Junaid</h1>
+        <div class="handle">junaid1233 · AI Engineer · Karachi</div>
+      </div>
+    </div>
+    <div class="readme">
+      <h2>README.md</h2>
+      <img class="panel" src="assets/header.svg?v=header11" alt="header" />
+      <div class="chips">
+        <span><img src="assets/chip-visitors.svg?v=chips1" alt="visitors 36" /></span>
+        <span><img src="assets/chip-followers.svg?v=chips1" alt="followers 4" /></span>
+        <span><img src="assets/chip-open.svg?v=chips1" alt="open to AI roles" /></span>
+        <span><img src="assets/chip-study.svg?v=chips1" alt="MS AI, NED University" /></span>
+      </div>
+      <img class="panel" src="assets/panel-about.svg" alt="about" />
+      <img class="panel" src="assets/panel-now.svg" alt="now" />
+      <img class="panel" src="assets/panel-expertise.svg" alt="expertise" />
+      <img class="panel" src="assets/divider.svg" alt="divider" />
+      <img class="panel" src="assets/panel-work.svg?v=projects1" alt="projects" />
+      <div class="chips">
+        <a href="https://github.com/junaid1233/GestureCam-AI"><img src="assets/tag-gesturecam.svg?v=projects1" alt="GestureCam AI" /></a>
+        <a href="https://github.com/junaid1233/voice-assistant-desktop-automation"><img src="assets/tag-bluepilot.svg?v=projects1" alt="BluePilot" /></a>
+        <a href="https://github.com/junaid1233/ai-doctor-project"><img src="assets/tag-bluesight.svg?v=projects1" alt="BlueSight" /></a>
+        <a href="https://github.com/junaid1233/spotter-fuel-route-api"><img src="assets/tag-fuel.svg?v=projects1" alt="Fuel Route API" /></a>
+        <a href="https://github.com/junaid1233/collab-docs-editor"><img src="assets/tag-raxha.svg?v=projects1" alt="Raxha Docs" /></a>
+        <a href="https://github.com/junaid1233/AI_Note_Summarizer"><img src="assets/tag-notes.svg?v=projects1" alt="Note Summarizer" /></a>
+      </div>
+      <img class="panel" src="assets/panel-journey.svg" alt="journey" />
+      <img class="panel" src="assets/panel-services.svg" alt="services" />
+      <img class="panel" src="assets/divider.svg" alt="divider" />
+      <img class="panel" src="assets/panel-activity.svg" alt="activity" />
+      <div class="row">
+        <img src="assets/stats.svg" alt="stats" />
+        <img src="assets/top-langs.svg" alt="langs" />
+      </div>
+      <div class="center"><img src="assets/streak.svg" alt="streak" style="border-radius:18px; box-shadow: 8px 8px 16px #c3cad8, -8px -8px 16px #ffffff;" /></div>
+      <details class="fold">
+        <summary>Extended metrics</summary>
+        <img class="panel" src="github-metrics.svg?v=ready1" alt="Extended GitHub metrics" />
+      </details>
+      <img class="panel" src="assets/divider.svg" alt="divider" />
+      <img class="panel" src="assets/panel-connect.svg" alt="connect" />
+      <div class="links">
+        <a href="https://github.com/junaid1233"><img src="assets/link-github.svg?v=links2" alt="GitHub" /></a>
+        <a href="https://www.linkedin.com/in/muhammad-junaid-56b051282/"><img src="assets/link-linkedin.svg?v=links2" alt="LinkedIn" /></a>
+        <a href="https://orcid.org/0009-0005-5645-6562"><img src="assets/link-orcid.svg?v=links2" alt="ORCID" /></a>
+        <a href="mailto:muhamadjunaid27@gmail.com"><img src="assets/link-email.svg?v=links2" alt="Email" /></a>
+      </div>
+      <img class="panel" src="assets/footer.svg" alt="footer" />
+      <img class="panel" src="assets/divider.svg" alt="divider" />
+      <img class="panel" src="assets/panel-snake.svg" alt="snake heading" />
+      <div class="snake-wrap">
+        <img src="assets/snake.svg" alt="Contribution snake" />
+      </div>
+    </div>
+  </div>
+</body>
+</html>

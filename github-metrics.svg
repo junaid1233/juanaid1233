@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000" role="img" aria-label="Extended GitHub metrics">
+  <title>Extended GitHub metrics</title>
+  <defs>
+    
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B74FF"/>
+      <stop offset="1" stop-color="#5A38F0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6C4DFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6C4DFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#6C4DFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="raised" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset in="blur" dx="7" dy="7" result="offDark"/>
+      <feFlood flood-color="#B7BFCE" flood-opacity="0.95" result="darkColor"/>
+      <feComposite in="darkColor" in2="offDark" operator="in" result="darkShadow"/>
+      <feOffset in="blur" dx="-7" dy="-7" result="offLight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.95" result="lightColor"/>
+      <feComposite in="lightColor" in2="offLight" operator="in" result="lightShadow"/>
+      <feMerge>
+        <feMergeNode in="darkShadow"/>
+        <feMergeNode in="lightShadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceAlpha" result="inv">
+        <feFuncA type="table" tableValues="1 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="inv" stdDeviation="3.5" result="blur"/>
+      <feOffset in="blur" dx="4" dy="4" result="offDark"/>
+      <feFlood flood-color="#B7BFCE" flood-opacity="0.9" result="darkColor"/>
+      <feComposite in="darkColor" in2="offDark" operator="in" result="darkRaw"/>
+      <feComposite in="darkRaw" in2="SourceAlpha" operator="in" result="darkInner"/>
+      <feOffset in="blur" dx="-4" dy="-4" result="offLight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.9" result="lightColor"/>
+      <feComposite in="lightColor" in2="offLight" operator="in" result="lightRaw"/>
+      <feComposite in="lightRaw" in2="SourceAlpha" operator="in" result="lightInner"/>
+      <feMerge>
+        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="darkInner"/>
+        <feMergeNode in="lightInner"/>
+      </feMerge>
+    </filter>
+
+  </defs>
+  
+  <rect width="900" height="1000" rx="28" fill="#E6EAF1"/>
+  <rect x="16" y="16" width="868" height="968" rx="24" fill="#E6EAF1" filter="url(#raised)"/>
+
+  <text x="40" y="52" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">GITHUB</text>
+  <text x="40" y="86" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Extended metrics</text>
+  <text x="40" y="112" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Public snapshot across profile, activity, languages, and repositories.</text>
+  <text x="40" y="180" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">OVERVIEW</text>
+  
+  <rect x="40" y="196" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="56" y="232" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">26</text>
+  <text x="56" y="256" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Public repos</text>
+
+  <rect x="320" y="196" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="336" y="232" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">86</text>
+  <text x="336" y="256" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Stars earned</text>
+
+  <rect x="600" y="196" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="616" y="232" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">6</text>
+  <text x="616" y="256" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Forks received</text>
+
+  <rect x="40" y="286" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="56" y="322" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">4</text>
+  <text x="56" y="346" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Followers</text>
+
+  <rect x="320" y="286" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="336" y="322" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">110</text>
+  <text x="336" y="346" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Contributions</text>
+
+  <rect x="600" y="286" width="260" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="616" y="322" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">2023</text>
+  <text x="616" y="346" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Building since</text>
+
+  <text x="40" y="388" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">ACTIVITY</text>
+  <text x="148" y="388" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Last-year work, streaks, and publishing.</text>
+  
+  <rect x="40" y="428" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="56" y="464" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">54</text>
+  <text x="56" y="488" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Commits, last year</text>
+
+  <rect x="250" y="428" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="266" y="464" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">6</text>
+  <text x="266" y="488" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Pull requests</text>
+
+  <rect x="460" y="428" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="476" y="464" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">1</text>
+  <text x="476" y="488" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Issues opened</text>
+
+  <rect x="670" y="428" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="686" y="464" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">3</text>
+  <text x="686" y="488" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Repos contributed</text>
+
+  <rect x="40" y="518" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="56" y="554" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">0</text>
+  <text x="56" y="578" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Current streak</text>
+
+  <rect x="250" y="518" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="266" y="554" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">3</text>
+  <text x="266" y="578" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Longest streak</text>
+
+  <rect x="460" y="518" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="476" y="554" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">1</text>
+  <text x="476" y="578" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Following</text>
+
+  <rect x="670" y="518" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="686" y="554" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">4</text>
+  <text x="686" y="578" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">GitHub Pages</text>
+
+  <text x="40" y="612" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Longest streak ran Aug 9 – Aug 11. Current streak is 0 days.</text>
+  <text x="40" y="644" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">LANGUAGES</text>
+  <text x="160" y="644" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Share of code across public repositories.</text>
+  
+  <text x="40" y="668" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">JavaScript</text>
+  <rect x="168" y="656" width="620" height="14" rx="7" fill="#E6EAF1" filter="url(#inset)"/>
+  <rect x="168" y="656" width="620.0" height="14" rx="7" fill="#6C4DFF"/>
+  <text x="802" y="668" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">33.20%</text>
+
+  <text x="40" y="700" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Python</text>
+  <rect x="168" y="688" width="620" height="14" rx="7" fill="#E6EAF1" filter="url(#inset)"/>
+  <rect x="168" y="688" width="505.0" height="14" rx="7" fill="#8B74FF"/>
+  <text x="802" y="700" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">27.04%</text>
+
+  <text x="40" y="732" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HTML</text>
+  <rect x="168" y="720" width="620" height="14" rx="7" fill="#E6EAF1" filter="url(#inset)"/>
+  <rect x="168" y="720" width="315.4" height="14" rx="7" fill="#A894FF"/>
+  <text x="802" y="732" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">16.89%</text>
+
+  <text x="40" y="764" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">CSS</text>
+  <rect x="168" y="752" width="620" height="14" rx="7" fill="#E6EAF1" filter="url(#inset)"/>
+  <rect x="168" y="752" width="266.5" height="14" rx="7" fill="#C4B8FF"/>
+  <text x="802" y="764" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">14.27%</text>
+
+  <text x="40" y="796" fill="#2C3344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">TypeScript</text>
+  <rect x="168" y="784" width="620" height="14" rx="7" fill="#E6EAF1" filter="url(#inset)"/>
+  <rect x="168" y="784" width="160.4" height="14" rx="7" fill="#4B2FE0"/>
+  <text x="802" y="796" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">8.59%</text>
+
+  <text x="40" y="840" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">REPOSITORIES</text>
+  <text x="176" y="840" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Primary language on original public repos, plus 2 forks.</text>
+  
+  <rect x="40" y="876" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="56" y="912" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">8</text>
+  <text x="56" y="936" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Python repos</text>
+
+  <rect x="250" y="876" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="266" y="912" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">6</text>
+  <text x="266" y="936" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">JavaScript repos</text>
+
+  <rect x="460" y="876" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="476" y="912" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">6</text>
+  <text x="476" y="936" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">HTML repos</text>
+
+  <rect x="670" y="876" width="190" height="78" rx="18" fill="#E6EAF1" filter="url(#inset)"/>
+  <text x="686" y="912" fill="#6C4DFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">24</text>
+  <text x="686" y="936" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Original repos</text>
+
+  <text x="40" y="972" fill="#6D7688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">1 TypeScript repo and 3 repos without a primary language are included in the 24 original repos.</text>
+
+</svg>

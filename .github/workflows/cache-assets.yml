@@ -1,0 +1,47 @@
+name: Cache Profile Assets
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  cache-assets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create assets folder
+        run: mkdir -p assets
+
+      - name: Download GitHub stats cards
+        run: |
+          BASE="https://github-readme-stats.vercel.app"
+          THEME="title_color=6C4DFF&icon_color=6C4DFF&text_color=2C3344&bg_color=E6EAF1&border_color=E6EAF1&border_radius=18"
+          curl -sL "${BASE}/api?username=junaid1233&show_icons=true&count_private=true&${THEME}" -o assets/stats.svg
+          curl -sL "${BASE}/api/top-langs/?username=junaid1233&layout=compact&langs_count=6&hide=scss,shell,Procfile&${THEME}" -o assets/top-langs.svg
+
+      - name: Download streak stats
+        run: >
+          curl -sL "https://streak-stats.demolab.com/?user=junaid1233&background=E6EAF1&stroke=E6EAF1&ring=6C4DFF&fire=6C4DFF&currStreakLabel=6C4DFF&sideLabels=6D7688&currStreakNum=2C3344&sideNums=2C3344&dates=6D7688&border=E6EAF1&border_radius=18"
+          -o assets/streak.svg
+
+      - name: Validate downloads
+        run: |
+          for f in assets/stats.svg assets/top-langs.svg assets/streak.svg; do
+            if [ ! -s "$f" ] || ! grep -q "<svg" "$f" || grep -qiE "DEPLOYMENT_PAUSED|DEPLOYMENT_NOT_FOUND|FUNCTION_RUNTIME|Not Found" "$f"; then
+              echo "Warning: $f is missing/invalid SVG, restoring previous version"
+              git checkout -- "$f" 2>/dev/null || rm -f "$f"
+            fi
+          done
+          python scripts/build_assets.py
+
+      - name: Commit updated assets
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh profile assets [skip ci]"
+          file_pattern: "assets/stats.svg assets/top-langs.svg assets/streak.svg"

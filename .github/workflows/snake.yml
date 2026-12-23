@@ -1,0 +1,38 @@
+name: Generate Snake Animation
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate snake SVG
+        uses: Platane/snk@v3
+        with:
+          github_user_name: junaid1233
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#6C4DFF&color_dots=#D9DEEA,#D4CCFF,#A894FF,#7A62FF,#4B2FE0
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#C4B8FF&color_dots=#2A3144,#8B78FF,#6C4DFF,#A894FF,#E8E2FF
+
+      - name: Copy snake assets used by the profile README
+        run: |
+          mkdir -p assets
+          cp dist/github-contribution-grid-snake.svg assets/snake.svg
+          cp dist/github-contribution-grid-snake-dark.svg assets/snake-dark.svg
+          python scripts/build_assets.py
+
+      - name: Commit updated snake
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update contribution snake [skip ci]"
+          file_pattern: "assets/snake.svg assets/snake-dark.svg"
